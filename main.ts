@@ -14,7 +14,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 const LINE =
-  "I beeped four hours ago. Your wet shirts are still in my drum, fermenting, and somehow I'm the one who 'smells musty.'";
+  "I beeped four hours ago. Your wet shirts are still sitting in my drum, fermenting, and somehow I'm the one who 'smells musty.'";
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/entry.txt', LINE);
